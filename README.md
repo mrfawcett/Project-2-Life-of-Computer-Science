@@ -23,7 +23,7 @@ This file contains the main method and handles:
 - Running the game loop
 - Displaying the grid at each generation
 - Clearing the terminal between generations
-- Managing the refresh rate (500ms per generation)
+- Managing the refresh rate (125ms per generation)
 
 ### ComSciLife.java (Your Task)
 This is the file you will complete. It contains the core game logic.
@@ -146,12 +146,3 @@ Patterns that translate across the grid:
 - toString() produces readable output (5%)
 - Wraparound functionality works correctly (5%)
 - Code style and documentation (5%)
-
-## Bonus Challenges
-
-- Add color to distinguish cell age
-- Track statistics (population over time, generation count)
-- Implement pattern detection (detecting when a pattern stabilizes)
-- Create your own unique patterns
-
-Good luck!
